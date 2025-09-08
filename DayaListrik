@@ -1,0 +1,43 @@
+import java.util.Scanner; 
+public class DayaListrik {
+     public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+    System.out.println("Program penghitung pemakaiaan listrik sederhana");
+        
+        //Input
+        int pemakaian, tariflistrik, ppj, totalbayar;
+        
+        //Output 1
+        String nama= "Bpk Asisten";
+        System.out.println("Masukkan nama : " + nama);
+        String kelurahan= "Java";
+        System.out.println("Kelurahan : " + kelurahan);
+        int a= 8000;
+        System.out.println("Masukkan posisi awal Kwh meter :" + a);
+        int b= 9000;
+        System.out.println("Masukkan posisi akhir Kwh meter: " + b);
+        int c= 140;
+        System.out.println("Masukkan biaya beban saat ini : " + c);
+        int d= 10;
+        System.out.println("Masukkan PPJ (dalam persen) : " + d);
+       
+        //Hitungan
+        pemakaian = b - a;
+        tariflistrik = c * 1000;
+        ppj = tariflistrik * 10/100;
+        totalbayar = ppj + tariflistrik;
+        
+        //Output 2
+        System.out.println("===================PLN Java===================");
+        String konsumen= "Bpk Asisten";
+        System.out.println("Nama" + konsumen);
+        String wilayah= "Java";
+        System.out.println("Kelurahan : " + wilayah);
+        System.out.println("Pemakaian bulan ini : " + pemakaian + "Kwh Meter");
+        System.out.println("Tarif listrik : Rp " + tariflistrik);
+        System.out.println("PPJ 10% : Rp " + ppj);
+        System.out.println("Total bayar : Rp " + totalbayar);
+        
+    System.out.println("======================================");
+}
+}
