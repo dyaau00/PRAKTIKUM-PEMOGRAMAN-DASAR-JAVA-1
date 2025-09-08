@@ -1,0 +1,25 @@
+import java.util.Scanner;
+public class LAPRAKDIAHAYURAHMADANI {
+        public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        
+        int operatorpertama, operatorkedua;
+        int Penjumlahan, Pengurangan, Perkalian;
+        double Pembagian;
+        System.out.print("Masukkan operator pertama : ");
+        operatorpertama = sc.nextInt();
+        System.out.print("Masukkan operator kedua : ");
+        operatorkedua = sc.nextInt();
+        
+        //Hitungan
+        Penjumlahan = operatorpertama + operatorkedua;
+        Pengurangan = operatorpertama - operatorkedua;
+        Perkalian = operatorpertama * operatorkedua;
+        Pembagian = (double) operatorpertama / operatorkedua;
+        
+        System.out.println("Hasil penjumlahan : " + Penjumlahan);
+        System.out.println("Hasil pengurangan : " + Pengurangan);
+        System.out.println("Hasil perkalian : " + Perkalian);
+        System.out.println("Hasil pembagian : " + Pembagian);
+}
+}
